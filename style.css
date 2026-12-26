@@ -1,0 +1,358 @@
+
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7ff;
+    color: #26324a;
+    line-height: 1.7;
+}
+
+/* Header */
+header {
+    background-color: #172554;
+    color: white;
+    padding: 25px 7%;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #c7d2fe;
+    font-size: 16px;
+}
+
+/* Professional Navigation */
+nav {
+    margin-top: 22px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0;
+    font-weight: bold;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+/* Main Sections */
+main {
+    width: 85%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+section {
+    background-color: white;
+    padding: 35px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+}
+
+section h2 {
+    color: #1d4ed8;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+section p {
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+/* Lists */
+ul, ol {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Links */
+section a {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+section a:hover {
+    background-color: #172554;
+}
+
+/* Footer */
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    section {
+        padding: 22px;
+    }
+}
+/* Skills Cards */
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.skill-card {
+    background-color: #e0eaff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #dbeafe;
+    transition: 0.3s;
+}
+
+.skill-card h3 {
+    color: #1d4ed8;
+    margin-bottom: 10px;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.10);
+}
+
+@media (max-width: 700px) {
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* Learning Partner Form */
+
+#partner form {
+    margin-top: 25px;
+}
+
+#partner label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+#partner input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+#partner input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+#partner button {
+    background-color: #2563eb;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#partner button:hover {
+    background-color: #172554;
+}
+/* Registration Form */
+
+#register form {
+    margin-top: 25px;
+}
+
+#register label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+#register input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+#register input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+#register button {
+    background-color: #2563eb;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#register button:hover {
+    background-color: #172554;
+}
+/* Skill Categories Table */
+
+#categories table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #f8faff;
+}
+
+#categories th,
+#categories td {
+    border: 1px solid #cbd5e1;
+    padding: 15px;
+    text-align: left;
+}
+
+#categories th {
+    background-color: #172554;
+    color: white;
+}
+
+#categories tr:nth-child(even) {
+    background-color: #e0eaff;
+}
+/* Search Box */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.search-box button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #172554;
+}
+/* About Section Image */
+#about img {
+    width: 100%;
+    max-width: 600px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+    margin: 20px auto;
+}
+/* Skill Card Images */
+.skill-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin-bottom: 15px;
+}
+/* Back to Top Button */
+#backToTop {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+}
+
+#backToTop:hover {
+    background-color: #172554;
+}
+/* Professional Footer */
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 30px;
+}
+
+footer h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    color: #c7d2fe;
+    margin-bottom: 12px;
+}
